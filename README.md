@@ -1,8 +1,10 @@
 # KS Client downloads and updates
 
-Download the Windows Setup EXE or Portable ZIP from [KS Client Releases](https://github.com/epicjatekosok/KS-Client-Updates/releases). Extract the Portable ZIP and run `KS-Client.exe`. Setup and Portable let you read the applicable terms before accepting. Your acceptance is stored locally for that license version.
+[Download KS Client Beta 1.0.83 for Windows x64](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.0.83-beta/KS-Client-beta-1.0.83-Setup.exe) · [Release notes](https://github.com/epicjatekosok/KS-Client-Updates/releases/tag/v1.0.83-beta) · [SHA-256 checksums](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.0.83-beta/SHA256SUMS.txt)
 
-[KS Client Beta 1.0.82 Windows installer and release notes / Telepítő és változáslista](https://github.com/epicjatekosok/KS-Client-Updates/releases/tag/v1.0.82-beta)
+Use the same Setup EXE for a new installation or a beta update. To upgrade, keep the existing installation scope and folder. Desktop shortcuts and taskbar pinning are separate options. Windows may require manual pinning. This build is unsigned.
+
+In the app, open **KS Settings → Updates → Update History** for patch notes. [Earlier releases](https://github.com/epicjatekosok/KS-Client-Updates/releases) may include portable ZIP archives. Setup and the client let you review the terms before accepting. Your acceptance is stored locally for that license version.
 
 ## Licensing
 
