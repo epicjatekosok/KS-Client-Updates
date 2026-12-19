@@ -2,7 +2,7 @@
 
 Download the Windows Setup EXE or Portable ZIP from [KS Client Releases](https://github.com/epicjatekosok/KS-Client-Updates/releases). Extract the Portable ZIP and run `KS-Client.exe`. Setup and Portable let you read the applicable terms before accepting. Your acceptance is stored locally for that license version.
 
-[Beta 1.0.81 release notes](RELEASE_BETA_181_EN.md) · [Magyar változáslista](RELEASE_BETA_181_HU.md)
+[KS Client Beta 1.0.82 Windows installer and release notes / Telepítő és változáslista](https://github.com/epicjatekosok/KS-Client-Updates/releases/tag/v1.0.82-beta)
 
 ## Licensing
 
