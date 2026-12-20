@@ -1,6 +1,6 @@
 # KS Client downloads and updates
 
-[Download KS Client Beta 1.0.86 for Windows x64](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.0.86-beta/KS-Client-beta-1.0.86-Setup.exe) · [Release notes](https://github.com/epicjatekosok/KS-Client-Updates/releases/tag/v1.0.86-beta) · [SHA-256 checksums](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.0.86-beta/SHA256SUMS.txt)
+[Download KS Client Beta 1.0.87 for Windows x64](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.0.87-beta/KS-Client-beta-1.0.87-Setup.exe) · [Release notes](https://github.com/epicjatekosok/KS-Client-Updates/releases/tag/v1.0.87-beta) · [SHA-256 checksums](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.0.87-beta/SHA256SUMS.txt)
 
 Use the same Setup EXE for a new installation or a beta update. To upgrade, keep the existing installation scope and folder. Desktop shortcuts and taskbar pinning are separate options. Windows may require manual pinning. This build is unsigned.
 
