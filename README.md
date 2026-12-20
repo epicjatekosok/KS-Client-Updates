@@ -1,8 +1,8 @@
 # KS Client downloads and updates
 
-## KS Client 1.1.0
+## KS Client 1.1.1
 
-[Download KS Client 1.1.0 for Windows x64](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.1.0/KS-Client-1.1.0-Setup.exe) · [SHA-256 checksums](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.1.0/SHA256SUMS.txt)
+[Download KS Client 1.1.1 for Windows x64](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.1.1/KS-Client-1.1.1-Setup.exe) · [SHA-256 checksums](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.1.1/SHA256SUMS.txt)
 
 **Windows x64** · Windows 10 version 1809 or later and Windows 11. This installer is unsigned. Use the same installer for a new installation or an upgrade. If prompted, keep your existing installation scope and folder. Windows may ask for confirmation.
 
@@ -20,9 +20,9 @@ All four experimental builds use manual installation. [Native checks](https://gi
 
 ## Updates
 
-Windows users can upgrade from 1.0.87 using the built-in updater. Follow the installer prompts if shown. Version 1.1.0 follows stable releases. Your automatic update preferences are preserved. You can also use the Windows installer linked above.
+Windows users can upgrade from 1.1.0 using the built-in updater. Follow the installer prompts if shown. Your automatic update preferences are preserved. You can also use the Windows installer linked above.
 
-In the app, open **KS Settings → Updates → Update History** for patch notes. [Read the 1.1.0 notes](RELEASE_110_EN.md) or [browse all releases](https://github.com/epicjatekosok/KS-Client-Updates/releases). Desktop shortcuts and taskbar pinning are separate Windows options. Windows may require manual pinning.
+In the app, open **KS Settings → Updates → Update History** for patch notes. [Read the 1.1.1 notes](RELEASE_111_EN.md) or [browse all releases](https://github.com/epicjatekosok/KS-Client-Updates/releases). Desktop shortcuts and taskbar pinning are separate Windows options. Windows may require manual pinning.
 
 Setup and the client let you review the terms before accepting. Your acceptance is stored locally for that license version.
 
