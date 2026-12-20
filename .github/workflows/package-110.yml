@@ -15,8 +15,6 @@ jobs:
         include:
           - {os: ubuntu-24.04, target: linux-x64}
           - {os: ubuntu-24.04-arm, target: linux-arm64}
-          - {os: macos-15, target: darwin-arm64}
-          - {os: macos-15-intel, target: darwin-x64}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 18
     steps:
@@ -126,7 +124,7 @@ jobs:
           Description: KS Client for Kirka.io (experimental Linux build)
            Unofficial Electron desktop client. Manual installation only.
           """)
-              run('dpkg-deb', '--root-owner-group', '-Zxz', '-z5', '-T2', '--build', root, package)
+              run('dpkg-deb', '--root-owner-group', '-Zxz', '-z5', '--build', root, package)
               run('sudo', 'apt-get', '-qq', 'update')
               run('sudo', 'apt-get', '-qq', 'install', '-y', 'xvfb', 'xauth', 'desktop-file-utils', './' + str(package))
               run('desktop-file-validate', '/usr/share/applications/ks-client.desktop')
