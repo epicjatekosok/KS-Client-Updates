@@ -15,6 +15,8 @@ jobs:
         include:
           - {os: ubuntu-24.04, target: linux-x64}
           - {os: ubuntu-24.04-arm, target: linux-arm64}
+          - {os: macos-15, target: darwin-arm64}
+          - {os: macos-15-intel, target: darwin-x64}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 18
     steps:
@@ -22,8 +24,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/epicjatekosok/KS-Client-Updates/releases/assets/911905410 > runtime.zip
-          echo '9280fceaf2542b6e13975b686e0f17508117a8b88d6e1d662e469febda14f88c  runtime.zip' | shasum -a 256 -c -
+          gh api -H 'Accept: application/octet-stream' repos/epicjatekosok/KS-Client-Updates/releases/assets/911937911 > runtime.zip
+          echo '488d7e64a691d0fb2f5fc91d780726ea37b87dbf143bc1b63d02de6f4a4273ec  runtime.zip' | shasum -a 256 -c -
       - name: Build, install, launch and verify
         run: |
           python3 -u - ${{ matrix.target }} <<'PY'
