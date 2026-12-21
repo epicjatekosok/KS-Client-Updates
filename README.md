@@ -1,8 +1,8 @@
 # KS Client downloads and updates
 
-## KS Client 1.1.3
+## KS Client 1.1.4
 
-[Download KS Client 1.1.3 for Windows x64](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.1.3/KS-Client-1.1.3-Setup.exe) · [SHA-256 checksums](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.1.3/SHA256SUMS.txt)
+[Download KS Client 1.1.4 for Windows x64](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.1.4/KS-Client-1.1.4-Setup.exe) · [SHA-256 checksums](https://github.com/epicjatekosok/KS-Client-Updates/releases/download/v1.1.4/SHA256SUMS.txt)
 
 **Windows x64** · Windows 10 version 1809 or later and Windows 11. This installer is unsigned. Use the same installer for a new installation or an upgrade. If prompted, keep your existing installation scope and folder. Windows may ask for confirmation.
 
@@ -20,9 +20,9 @@ All four experimental builds use manual installation. [Native checks](https://gi
 
 ## Updates
 
-Windows users can upgrade from 1.1.2 using the built-in updater. Follow the installer prompts if shown. Your automatic update preferences are preserved. You can also use the Windows installer linked above.
+Windows users can upgrade from 1.1.3 using the built-in updater. Follow the installer prompts if shown. Your automatic update preferences are preserved. You can also use the Windows installer linked above.
 
-In the app, open **KS Settings → Updates → Update History** for patch notes. [Read the 1.1.3 notes](RELEASE_113_EN.md) or [browse all releases](https://github.com/epicjatekosok/KS-Client-Updates/releases). Desktop shortcuts and taskbar pinning are separate Windows options. Windows may require manual pinning.
+In the app, open **KS Settings → Updates → Update History** for patch notes. [Read the 1.1.4 notes](RELEASE_114_EN.md) or [browse all releases](https://github.com/epicjatekosok/KS-Client-Updates/releases). Desktop shortcuts and taskbar pinning are separate Windows options. Windows may require manual pinning.
 
 Setup and the client let you review the terms before accepting. Your acceptance is stored locally for that license version.
 
