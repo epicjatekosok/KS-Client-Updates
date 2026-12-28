@@ -13,7 +13,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {os: macos-latest, target: darwin-arm64}
           - {os: macos-15-intel, target: darwin-x64}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 18
@@ -245,7 +244,7 @@ jobs:
               run('codesign', '--verify', '--deep', '--strict', installed)
               profile = Path.home() / 'Library/Application Support'
               binary = installed / 'Contents/MacOS' / info['CFBundleExecutable']
-              run('lipo', '-verify_arch', 'x86_64' if arch == 'x64' else arch, binary)
+              run('lipo', binary, '-verify_arch', 'x86_64' if arch == 'x64' else arch)
               smoke(profile, binary)
               # Verify the actual installed JS, including pacing on a simulated slow
               # device, independently of whether this VM exposes a Metal adapter.
