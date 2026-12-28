@@ -15,7 +15,7 @@ jobs:
         include:
           - {os: ubuntu-24.04, target: linux-x64}
           - {os: ubuntu-24.04-arm, target: linux-arm64}
-          - {os: macos-15, target: darwin-arm64}
+          - {os: macos-26, target: darwin-arm64}
           - {os: macos-15-intel, target: darwin-x64}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 18
@@ -65,7 +65,12 @@ jobs:
           def smoke(root, *command, render=False):
               log = root / 'KSClient/electron-1.1.12.log'
               offset = log.stat().st_size if log.exists() else 0
-              flags = ['--ks-self-test'] + (['--ks-render-test', '--disable-frame-rate-limit'] if render else [])
+              # Hosted machines have no supported GPU. Only the offline, in-memory
+              # render fixture uses SwiftShader. Neither the app nor launcher sets it.
+              flags = ['--ks-self-test']
+              if render:
+                  flags.extend(['--ks-render-test', '--disable-frame-rate-limit',
+                                '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'])
               try:
                   run(*command, *flags, timeout=70)
               finally:
@@ -120,13 +125,19 @@ jobs:
           Icon=ks-client
           Terminal=false
           Categories=Game;ActionGame;
-          Actions=X11;
+          Actions=X11;Recovery;
 
           [Desktop Action X11]
           Name=Launch KS Client with X11
           Name[hu]=KS Client indítása X11 módban
           Name[de]=KS Client mit X11 starten
           Exec=/usr/bin/ks-client --class=ks-client --ozone-platform=x11
+
+          [Desktop Action Recovery]
+          Name=Start with default GPU settings
+          Name[hu]=Indítás alapértelmezett GPU-beállításokkal
+          Name[de]=Mit Standard-GPU-Einstellungen starten
+          Exec=/usr/bin/ks-client --class=ks-client --ks-browser-safe-mode
           """)
               size = sum(f.stat().st_size for f in app.rglob('*') if f.is_file()) // 1024
               (root / 'DEBIAN/control').write_text(f"""Package: ks-client
@@ -134,6 +145,7 @@ jobs:
           Architecture: {'amd64' if arch == 'x64' else 'arm64'}
           Section: games
           Priority: optional
+          Recommends: libgl1-mesa-dri, mesa-vulkan-drivers
           Installed-Size: {size}
           Maintainer: KS Client <epicjatekosok@users.noreply.github.com>
           Homepage: https://github.com/epicjatekosok/KS-Client-Updates
@@ -163,6 +175,7 @@ jobs:
               assert Path('/usr/bin/ks-client').resolve() == Path('/opt/ks-client/ks-client')
               profile = Path.home() / '.config'
               smoke(profile, 'xvfb-run', '-a', '/usr/bin/ks-client', '--class=ks-client', '--ozone-platform=x11')
+              smoke(profile, 'xvfb-run', '-a', '/usr/bin/ks-client', '--class=ks-client', '--ks-browser-safe-mode')
               with tempfile.TemporaryDirectory() as runtime:
                   os.environ.update(XDG_RUNTIME_DIR=runtime, WAYLAND_DISPLAY='ks-wayland', XDG_SESSION_TYPE='wayland')
                   weston = subprocess.Popen(['weston','--backend=headless-backend.so','--socket=ks-wayland','--idle-time=0'])
